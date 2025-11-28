@@ -12,7 +12,7 @@ This repository contains the simulation code, numerical models, and data generat
 > *Mahomane R. M. Ronald & Govender Megandhren*
 > *Submitted to Classical and Quantum Gravity (IOP Publishing)*
 
-This project models the global network of gravitational wave detectors (LIGO, Virgo, KAGRA, LIGO-India) not as isolated instruments, but as a single, coherent **"Planetary Interferometer."** It demonstrates how system-level coordination—specifically regarding duty cycles and glitch rejection—can yield scientific performance gains comparable to hardware upgrades.
+This project models the global network of gravitational wave detectors (LIGO, Virgo, KAGRA, LIGO-India) not as isolated instruments, but as a single, coherent **"Planetary Interferometer."** It demonstrates how system-level coordination specifically regarding duty cycles and glitch rejection can yield scientific performance gains comparable to hardware upgrades.
 
 ## Key Features
 
@@ -29,8 +29,8 @@ To run these simulations locally, you need Python 3.8+ and the following scienti
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/YOUR_USERNAME/global-gw-network-optimization.git
-    cd global-gw-network-optimization
+    git clone https://github.com/Nube1/planetary-interferometer-optimization.git
+    cd planetary-interferometer-optimization
     ```
 
 2.  Install dependencies:
